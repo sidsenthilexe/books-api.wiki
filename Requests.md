@@ -1,4 +1,4 @@
-_All requests use `http://books.sidsenthil.hackclub.app`_
+_All requests use `http://books.sidsenthil.hackclub.app`_   
 _Integers <int> do not use quotes, strings <str> must use double quotes_ 
 
 ## GET: `/help`
