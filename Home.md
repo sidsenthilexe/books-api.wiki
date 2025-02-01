@@ -2,7 +2,4 @@
 This API is built in Python using Flask.
 
 ## How to use the API
-The API is not currently being hosted, but it will be soon!
-
-## The premise
-The API is simple - it's essentially a database of books and authors.
+The API has a development build up at `http://books.sidsenthil.hackclub.app`. All responses will be in .json. All body inputs must also be .json (check [Requests](https://github.com/sidsenthilexe/books-api/wiki/Requests) for more info).
